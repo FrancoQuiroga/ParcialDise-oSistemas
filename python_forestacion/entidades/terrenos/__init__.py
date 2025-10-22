@@ -1,0 +1,1 @@
+"""Entidades para gestion de terrenos y plantaciones."""
